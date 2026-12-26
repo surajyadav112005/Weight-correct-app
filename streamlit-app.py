@@ -9,7 +9,7 @@
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body {
       margin: 0;
-      padding: 24px;
+      padding:24px;
       background: #0f172a;
       color: #e2e8f0;
       display: flex;
