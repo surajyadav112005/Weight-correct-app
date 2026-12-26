@@ -6,4 +6,4 @@ client=genai.Client(api_key="AQ.Ab8RN6KpxwSabJWdy6dl0VHrJArdiCnznQUSJJH5Mg-Xa8nV
 prompt=st.text_input('Enter prompt:')
 if uploaded_file and prompt:
   bytes_data=uploaded_file.getvalue() 
-    response=client.models.generate_content(model='gemini-1.5-flash;contents.[bytes_data,prompt])
+  response = client.models.generate_content(model='gemini-1.5-flash;contents=[bytes_data,prompt])
