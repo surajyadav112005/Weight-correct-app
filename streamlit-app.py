@@ -1,3 +1,4 @@
 import streamlit as st
 st.title('Receipt App')
 uploaded_file = st.file_uploader('Choose a file')
+genai.Client(api_key="AQ.Ab8RN6KpxwSabJWdy6dl0VHrJArdiCnznQUSJJH5Mg-Xa8nVHw)
