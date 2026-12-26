@@ -226,12 +226,3 @@ watermark: DRAFT"
         a.download = uploadedName;
         a.click();
         URL.revokeObjectURL(url);
-
-        statusEl.textContent = `तैयार! "${uploadedName}" डाउनलोड हो गई है।`;
-      } catch (err) {
-        statusEl.textContent = "एरर: " + err.message;
-      }
-    });
-  </script>
-</body>
-</html>
